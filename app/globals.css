@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f5fb;
+  --foreground: #1e1b2e;
+
+  /* Sidebar */
+  --sidebar-top: #2c1a63;
+  --sidebar-bottom: #1a1035;
+  --sidebar-active: #4f2fc4;
+
+  /* Brand */
+  --brand-purple: #6c3ff2;
+  --brand-purple-dark: #5a2fe0;
+  --brand-blue: #2f6fed;
+
+  /* Status colors */
+  --status-draft-bg: #eef0f4;
+  --status-draft-fg: #667085;
+  --status-submitted-bg: #e7f7ee;
+  --status-submitted-fg: #17a460;
+  --status-verified-bg: #e8f2ff;
+  --status-verified-fg: #2f7ff0;
+  --status-processed-bg: #fff6e0;
+  --status-processed-fg: #c8930a;
+  --status-audited-bg: #f2ecff;
+  --status-audited-fg: #7c4de0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+
+  --color-sidebar-top: var(--sidebar-top);
+  --color-sidebar-bottom: var(--sidebar-bottom);
+  --color-sidebar-active: var(--sidebar-active);
+
+  --color-brand-purple: var(--brand-purple);
+  --color-brand-purple-dark: var(--brand-purple-dark);
+  --color-brand-blue: var(--brand-blue);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8d5e6;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
